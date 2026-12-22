@@ -1,5 +1,9 @@
 # Do Figma ao código com o Claude: um guia para criar o seu design system
 
+🇧🇷 Português | 🇺🇸 [English](en/README.md)
+
+[![Licença: CC BY 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY%204.0-blue)](LICENSE)
+
 Este guia mostra, passo a passo, como criar um design system completo com a ajuda do Claude:
 
 - tokens;
@@ -72,6 +76,12 @@ Para ter ideia do tamanho:
 - uma skill que permite a qualquer pessoa do time pedir uma tela nova em português e receber no padrão.
 
 Você não precisa chegar a tudo isso. O guia funciona para um design system com cinco componentes ou com cinquenta.
+
+## Licença
+
+Este guia está sob a licença [Creative Commons Atribuição 4.0 (CC BY 4.0)](LICENSE). Você pode ler, copiar, compartilhar, traduzir e adaptar, inclusive para uso comercial, desde que dê o crédito e indique este repositório.
+
+Os pedidos de exemplo e os trechos de código podem ser copiados para o seu projeto sem precisar dar crédito.
 
 ## Contribuir
 
