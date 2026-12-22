@@ -22,7 +22,25 @@ Os componentes viraram **Web Components**: elementos HTML próprios, como `<ds-b
 
 Se o seu time já usa um framework, tudo bem. O processo do guia é o mesmo. O que importa é decidir antes e escrever a decisão.
 
-### 2. Em que idioma ficam os nomes
+### 2. Em que fundação os componentes se apoiam
+
+Não comece os componentes do zero. Escolha uma **biblioteca de componentes de referência**, madura e acessível, e use-a como fundação. Nós usamos a [Base UI](https://base-ui.com), e foi a decisão que mais deu segurança ao projeto.
+
+A Base UI é uma biblioteca de componentes **sem visual próprio** (chamada de *headless*). Ela resolve a parte difícil e invisível de cada componente, e deixa a aparência para você. A documentação dela é pública e detalhada, e foi dali que tiramos:
+
+- **a lista de componentes:** quais existem e quais um produto costuma precisar (botão, campo, seleção, abas, diálogo, menu, tooltip…);
+- **a anatomia:** as partes de cada componente e o nome de cada uma (o gatilho, o painel, o ícone, a mensagem de erro…);
+- **os estados:** aberto, fechado, selecionado, desabilitado, inválido;
+- **o teclado:** o que Tab, Enter, Esc e as setas fazem em cada componente;
+- **a acessibilidade:** o que o leitor de tela anuncia, como o foco entra e sai de um diálogo.
+
+O visual vem do seu Figma e dos seus tokens. A estrutura e o comportamento vêm da Base UI. Assim você não precisa inventar como um menu deve funcionar pelo teclado: segue um padrão já testado por muita gente.
+
+**A Base UI é referência, não dependência.** Ela é feita para React. Como nosso código é HTML, CSS e JavaScript puros, não instalamos nada dela: lemos a documentação e reproduzimos a anatomia e o comportamento nos nossos Web Components. Se o seu time usa React, você pode usar a própria biblioteca no código.
+
+Quando a biblioteca de referência lança um componente novo, vale comparar com o que você tem. Fizemos isso com o campo de senha, e incorporamos o que fazia sentido.
+
+### 3. Em que idioma ficam os nomes
 
 Decidimos assim:
 
@@ -31,15 +49,15 @@ Decidimos assim:
 
 Misturar idiomas nos nomes técnicos confunde. Fizemos essa troca no meio do projeto, e ela custou uma revisão inteira.
 
-### 3. Como os nomes do Figma viram código
+### 4. Como os nomes do Figma viram código
 
 Estabeleça que o nome no Figma e no código é o mesmo. `Variant=Primary` no Figma vira `variant="primary"` no código. Assim ninguém precisa de tabela de tradução.
 
-### 4. Quem decide em caso de dúvida
+### 5. Quem decide em caso de dúvida
 
-Nossa regra foi esta: **o Figma decide o visual, e os tokens decidem os valores.** Se o código e o Figma discordam sobre a aparência de um botão, vale o Figma. Se discordam sobre o valor de um espaçamento, vale o token.
+Nossa regra foi esta: **o Figma decide o visual, os tokens decidem os valores, e a Base UI decide o comportamento.** Se o código e o Figma discordam sobre a aparência de um botão, vale o Figma. Se discordam sobre o valor de um espaçamento, vale o token. Se a dúvida é o que a tecla Esc faz num menu, vale a Base UI.
 
-### 5. Que temas o produto vai ter
+### 6. Que temas o produto vai ter
 
 Pense agora em:
 
@@ -49,11 +67,11 @@ Pense agora em:
 
 Preparamos temas sazonais desde cedo. Foi fácil porque as cores já eram todas variables. Se tivessem sido digitadas soltas nas telas, seria um retrabalho enorme.
 
-### 6. Qual biblioteca de ícones usar
+### 7. Qual biblioteca de ícones usar
 
 Escolha **uma só**, de preferência aberta e grande, e use sempre. Usamos a [Lucide](https://lucide.dev). Ícones exclusivos do produto (os símbolos que só ele tem) ficam numa família à parte, com o mesmo estilo de traço.
 
-### 7. Acessibilidade mínima
+### 8. Acessibilidade mínima
 
 Defina o mínimo agora:
 
@@ -63,7 +81,7 @@ Defina o mínimo agora:
 
 Quando é regra desde o início, o Claude confere em cada componente.
 
-### 8. O que fica fora
+### 9. O que fica fora
 
 Tão importante quanto o que entra. No nosso projeto, um aplicativo de computador e uma versão instalável do site (PWA) foram retirados no caminho. Cortar cedo evita gastar tempo com o que não vai sair.
 
@@ -79,6 +97,10 @@ Um modelo para começar:
 ## Base técnica
 - HTML, CSS e JavaScript puros. Nada de framework no código que vai para o navegador.
 - Componentes são Web Components com o prefixo `ds-` (ex.: `<ds-button>`).
+
+## Fundação dos componentes
+- A Base UI (base-ui.com) é a referência de anatomia, estados, teclado e acessibilidade.
+- Ela é só referência: nada dela é instalado no código.
 
 ## Tokens
 - Cor, espaçamento, raio, tipografia e sombra vêm só dos tokens.
@@ -99,7 +121,7 @@ Um modelo para começar:
 - Contraste mínimo WCAG 2.1 AA nos dois temas.
 
 ## Fonte de design
-- Em dúvida entre o código e o Figma, o Figma decide o visual; os tokens decidem os valores.
+- Em dúvida: o Figma decide o visual, os tokens decidem os valores e a Base UI decide o comportamento.
 
 ## Organização
 - Todo componente novo ganha código, exemplo no catálogo e documentação em português.
@@ -112,7 +134,9 @@ No começo, enquanto tudo ainda está só no Figma, você pode guardar essas reg
 ```
 Vou criar um design system que começa no Figma e depois vira código.
 Me ajude a decidir: com que tecnologia fazer os componentes, em que
-idioma ficam os nomes técnicos e como os nomes do Figma viram código.
+idioma ficam os nomes técnicos, como os nomes do Figma viram código e
+que biblioteca de componentes usar como referência de estrutura e
+comportamento.
 Explique as opções em linguagem simples e recomende uma.
 ```
 

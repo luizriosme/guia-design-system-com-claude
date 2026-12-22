@@ -11,6 +11,7 @@
 | Ferramenta | Para que serve | Precisa pagar? |
 |---|---|---|
 | **Claude**, com o **Claude Code** | Conversar, planejar, criar no Figma e escrever o código | Precisa de um plano pago do Claude |
+| **Base UI** | A fundação dos componentes: anatomia, estados, teclado e acessibilidade de cada um. Usada como referência, lendo a documentação | Gratuita e aberta |
 | **Figma** | Desenhar as variables, os componentes e as telas | Dá para começar no gratuito. Alguns recursos de variables (como vários modos de tema) podem pedir plano pago: confira antes |
 | **GitHub** | Guardar o código, o histórico e as revisões | Gratuito para repositórios privados e públicos |
 | **Node.js** | Rodar os scripts do projeto no seu computador | Gratuito |

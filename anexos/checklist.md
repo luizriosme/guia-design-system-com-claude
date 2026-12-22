@@ -9,6 +9,7 @@ Para acompanhar o seu projeto do começo ao fim. Copie para um documento seu e v
 
 ## 1 · Planejar
 - [ ] Tecnologia dos componentes decidida
+- [ ] Fundação dos componentes escolhida (Base UI ou outra referência)
 - [ ] Idioma dos nomes técnicos decidido (e da documentação)
 - [ ] Regra de nomes Figma → código definida
 - [ ] Temas previstos (claro, escuro, datas, marcas)
@@ -26,10 +27,11 @@ Para acompanhar o seu projeto do começo ao fim. Copie para um documento seu e v
 - [ ] Páginas do arquivo organizadas
 
 ## 3 · Componentes
+- [ ] Inventário a partir da Base UI, mais os componentes do produto
 - [ ] Ordem de construção aprovada
 - [ ] Variantes, tamanhos e todos os estados (com foco)
 - [ ] Tudo ligado às variables
-- [ ] Card "Doc — Nome" em cada componente
+- [ ] Card "Doc — Nome" em cada componente, com o link da referência
 - [ ] Componentes organizados em seções
 - [ ] Auditoria geral feita
 
@@ -48,7 +50,7 @@ Para acompanhar o seu projeto do começo ao fim. Copie para um documento seu e v
 - [ ] `CLAUDE.md` com as regras
 - [ ] Tokens em JSON, CSS gerado por script
 - [ ] Ícones em código
-- [ ] Componentes em lotes, cada um com código, story e README
+- [ ] Componentes em lotes, cada um com código, story e README, seguindo a anatomia e o teclado da referência
 
 ## 6 · Catálogo
 - [ ] Storybook com todas as stories e troca de tema

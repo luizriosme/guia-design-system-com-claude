@@ -10,6 +10,8 @@ Este guia mostra, passo a passo, como criar um design system completo com a ajud
 - artes para redes sociais;
 - uma skill que ensina outras pessoas (e outras IAs) a construir no mesmo padrão.
 
+Os componentes se apoiam na [Base UI](https://base-ui.com), uma biblioteca aberta e acessível usada como fundação de estrutura e comportamento. O visual é todo seu.
+
 Tudo aqui saiu de um projeto real, feito em pouco mais de dez dias por uma pessoa de design conversando com o Claude. Contamos o caminho que deu certo, as decisões que tomamos, os erros que custaram tempo e os pedidos que funcionaram. Assim você pode repetir com o seu projeto.
 
 ## Para quem é
@@ -40,9 +42,9 @@ Se você tem pressa, leia o capítulo 1 e o 11 primeiro. Eles dizem o que planej
 | | Capítulo | O que você aprende |
 |---|---|---|
 | 0 | [Antes de começar](capitulos/00-antes-de-comecar.md) | Ferramentas, contas e como conversar com o Claude |
-| 1 | [Planejar o design system](capitulos/01-planejar.md) | As decisões de base e as regras que guiam todo o resto |
+| 1 | [Planejar o design system](capitulos/01-planejar.md) | As decisões de base, a fundação dos componentes (Base UI) e as regras que guiam todo o resto |
 | 2 | [A fundação no Figma](capitulos/02-fundacao-no-figma.md) | Variables (tokens), temas e biblioteca de ícones |
-| 3 | [Componentes no Figma](capitulos/03-componentes-no-figma.md) | Variantes, estados, acessibilidade e a documentação de cada componente |
+| 3 | [Componentes no Figma](capitulos/03-componentes-no-figma.md) | Partir da Base UI, variantes, estados, acessibilidade e a documentação de cada componente |
 | 4 | [Telas e protótipo](capitulos/04-telas-e-prototipo.md) | Montar as telas só com componentes, casos de erro e o protótipo navegável |
 | 5 | [Do Figma ao código](capitulos/05-do-figma-ao-codigo.md) | O repositório, os tokens em código e os componentes |
 | 6 | [Catálogo com Storybook e Chromatic](capitulos/06-storybook-e-chromatic.md) | Publicar os componentes e revisar o visual a cada mudança |

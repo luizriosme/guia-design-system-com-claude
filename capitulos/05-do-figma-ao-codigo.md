@@ -69,7 +69,13 @@ Na mesma ordem do Figma, um lote por vez, cada lote num PR. Para cada componente
 3. cria o exemplo no catálogo (capítulo 6);
 4. escreve um README em português.
 
-Uma referência que ajudou muito: usamos a documentação de uma biblioteca de componentes acessíveis já madura ([Base UI](https://base-ui.com)) como guia de **comportamento**. Ela ajudou a decidir como o teclado deve funcionar num menu, o que o leitor de tela anuncia e como um diálogo prende o foco. O visual vinha do nosso Figma; o comportamento seguia boas práticas testadas.
+Aqui a fundação escolhida no capítulo 1 rende de novo. Como os componentes do Figma já seguiam a anatomia e os estados da [Base UI](https://base-ui.com), o código reproduz a mesma estrutura:
+
+- as partes do componente têm os mesmos nomes;
+- os estados viram atributos que o CSS usa (por exemplo, `data-open` ou `data-disabled`);
+- o teclado, o foco e os anúncios para leitor de tela seguem o que a documentação dela descreve.
+
+Para cada componente, o Claude lê três fontes: o card de documentação no Figma (visual), os tokens (valores) e a página na Base UI (comportamento). O README de cada componente aponta a referência usada, para quem for manter saber de onde veio cada decisão.
 
 ### 6. Revise no navegador
 
@@ -110,15 +116,17 @@ JSON e um script que gera o CSS. O CSS gerado não deve ser editado
 
 ```
 Siga para o próximo lote de componentes do roteiro. Para cada um:
-leia o card "Doc —" no Figma, escreva o Web Component, o exemplo no
-catálogo e o README em português. Teste teclado e os dois temas.
+leia o card "Doc —" no Figma e a página do componente na Base UI,
+escreva o Web Component com a mesma anatomia e o mesmo comportamento
+de teclado, o exemplo no catálogo e o README em português. Teste
+teclado e os dois temas.
 ```
 
 ## Cuidados
 
 - **Um PR por lote, não um PR gigante.** PRs pequenos são fáceis de revisar e de desfazer.
 - **Confira antes do merge.** Pergunte "o código já segue esse padrão?" antes de aprovar. O Claude confere e diz o que falta.
-- **Quando uma referência externa lançar algo novo,** avalie antes de adotar. Ao ver componentes novos na biblioteca de referência, pedimos ao Claude para comparar com o nosso, e incorporamos só o que fazia sentido.
+- **Quando a Base UI lançar algo novo,** avalie antes de adotar. Ao ver um campo de senha e uma lista de seleção novos na Base UI, pedimos ao Claude para comparar com o que tínhamos. Incorporamos o campo de senha e deixamos a lista para quando uma tela precisasse.
 
 ---
 

@@ -15,7 +15,9 @@ coisa, me ajude a entender as etapas e o que preciso preparar.
 ```
 Vou criar um design system que começa no Figma e depois vira código.
 Me ajude a decidir: com que tecnologia fazer os componentes, em que
-idioma ficam os nomes técnicos e como os nomes do Figma viram código.
+idioma ficam os nomes técnicos, como os nomes do Figma viram código e
+que biblioteca de componentes usar como referência de estrutura e
+comportamento.
 Explique as opções em linguagem simples e recomende uma.
 ```
 
@@ -53,10 +55,13 @@ piloto com Natal para eu avaliar.
 ## [3 · Componentes no Figma](../capitulos/03-componentes-no-figma.md)
 
 ```
-Vamos criar os componentes do design system. Proponha uma ordem de
-construção, começando pelos mais simples, e agrupe em lotes. Para
+Vamos criar os componentes do design system usando a Base UI
+(base-ui.com) como fundação de anatomia, estados, teclado e
+acessibilidade. O visual vem das nossas variables. Proponha uma ordem
+de construção, começando pelos mais simples, e agrupe em lotes. Para
 cada componente: variantes, tamanhos, todos os estados (incluindo
-foco), tudo ligado às variables e um card "Doc — Nome" ao lado.
+foco), tudo ligado às variables e um card "Doc — Nome" ao lado, com
+o link da referência na Base UI.
 ```
 
 ```
@@ -118,8 +123,10 @@ JSON e um script que gera o CSS. O CSS gerado não deve ser editado
 
 ```
 Siga para o próximo lote de componentes do roteiro. Para cada um:
-leia o card "Doc —" no Figma, escreva o Web Component, o exemplo no
-catálogo e o README em português. Teste teclado e os dois temas.
+leia o card "Doc —" no Figma e a página do componente na Base UI,
+escreva o Web Component com a mesma anatomia e o mesmo comportamento
+de teclado, o exemplo no catálogo e o README em português. Teste
+teclado e os dois temas.
 ```
 
 ## [6 · Catálogo com Storybook e Chromatic](../capitulos/06-storybook-e-chromatic.md)

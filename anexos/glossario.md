@@ -5,6 +5,8 @@ Os termos do guia, em linguagem simples.
 | Termo | O que é |
 |---|---|
 | **Acessibilidade** | Fazer o produto funcionar para todas as pessoas, incluindo quem usa leitor de tela, navega pelo teclado ou enxerga pouco contraste. |
+| **Anatomia** | As partes que formam um componente, cada uma com um nome. Por exemplo, o gatilho, o painel e o ícone de um menu. |
+| **Base UI** | Biblioteca aberta de componentes sem visual próprio. Aqui, a fundação de anatomia, estados, teclado e acessibilidade dos componentes. |
 | **Branch** | Uma cópia de trabalho do projeto onde você faz uma mudança sem afetar a versão principal. |
 | **CHANGELOG** | Arquivo que registra o que mudou em cada versão. |
 | **Chromatic** | Serviço que publica o Storybook e compara prints dos componentes a cada mudança. |
@@ -19,6 +21,7 @@ Os termos do guia, em linguagem simples.
 | **Eval** | Um pedido de teste, com critérios, para conferir se uma skill funciona. |
 | **Foco visível** | O contorno que mostra qual elemento está selecionado quando se navega pelo teclado. |
 | **GitHub** | Serviço que guarda o código, o histórico e as revisões do projeto. |
+| **Headless** | Componente que traz estrutura e comportamento, mas nenhuma aparência. O visual fica por sua conta. |
 | **HTML** | A linguagem que define a estrutura das páginas: títulos, textos, botões. |
 | **JavaScript** | A linguagem que dá comportamento às páginas: o que acontece no clique, a validação de um formulário. |
 | **JSON** | Um formato de arquivo de texto para guardar dados organizados. |

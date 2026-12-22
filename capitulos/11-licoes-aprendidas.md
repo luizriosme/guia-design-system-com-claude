@@ -6,6 +6,8 @@ O que faríamos igual, o que faríamos diferente e o que só aprendemos fazendo.
 
 **Começar pelo Figma, com as variables antes de tudo.** Quando chegou a hora do código, os tokens já estavam organizados, e cada componente tinha um "contrato" claro. Passar para o código foi tradução, não invenção.
 
+**Apoiar os componentes numa fundação sólida.** Usar a Base UI como referência de anatomia, estados, teclado e acessibilidade poupou dezenas de decisões e deu ao design system um comportamento já testado. O tempo foi para o que era só nosso: o visual.
+
 **Documentar cada componente no próprio Figma.** O card "Doc — Nome" serviu ao time e ao Claude. Na fase de código, ele lia o card antes de escrever cada componente.
 
 **Pedir opinião antes de pedir execução.** As decisões mais acertadas vieram de perguntas como "faz sentido?" e "qual a melhor forma?". O Claude explica as opções e recomenda, e você decide com informação.
